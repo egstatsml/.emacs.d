@@ -229,8 +229,6 @@ ARG used for 'preivous-error' function."
   :config
   (czm-tex-fold-set-defaults)
   (czm-tex-fold-install)
-  :custom
-  (czm-tex-fold-bib-file "~/doit/refs.bib")
   :hook
   (LaTeX-mode . tex-fold-mode))
 

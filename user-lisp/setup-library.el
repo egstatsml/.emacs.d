@@ -4,8 +4,6 @@
 
 (use-package library
   :if my/graphical
-  :defer t
-  :after (czm-tex-util latex org-ref)
   :ensure (library
 	   :host github
 	   :repo "ultronozm/library.el")
