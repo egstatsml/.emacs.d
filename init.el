@@ -161,6 +161,7 @@ Give prefix to open in a new window"
 (require 'helheim-deadgrep) ; Interface for Ripgrep in Emacs
 
 (require 'setup-tramp)
+(require 'setup-vundo)
 ;;; IDE
 (when (not my/android)
   (require 'setup-project)
@@ -220,6 +221,8 @@ Give prefix to open in a new window"
   (require 'setup-pdf)
   (require 'setup-library)
   (require 'setup-bib)
+  (use-package emacs-everywhere
+    :ensure t)
   (use-package
    fancy-compilation
   :ensure t
